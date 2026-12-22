@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Support — TapBest</title>
+    <meta name="description" content="Help, troubleshooting, and privacy-safe support instructions for TapBest on iPhone and Chrome." />
+    <link rel="icon" type="image/svg+xml" href="./assets/mark-dark.svg" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --canvas: #f5f4f0;
+        --surface: #ffffff;
+        --surface-muted: #efebe8;
+        --ink: #181715;
+        --ink-2: #464341;
+        --ink-3: #524e4b;
+        --hairline: rgba(24, 23, 21, 0.10);
+        --pine: #365e47;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --canvas: #151413;
+          --surface: #1f1e1c;
+          --surface-muted: #262422;
+          --ink: #f4f3ef;
+          --ink-2: #bcb8b4;
+          --ink-3: #aba7a3;
+          --hairline: rgba(244, 243, 239, 0.12);
+          --pine: #8bb99e;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+        background: var(--canvas);
+        color: var(--ink);
+        line-height: 1.65;
+      }
+      header, main, footer { max-width: 760px; margin: 0 auto; padding-inline: 20px; }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-block: 24px 16px;
+        border-bottom: 1px solid var(--hairline);
+      }
+      .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); }
+      .brand-mark { display: block; width: 28px; height: 28px; border-radius: 7px; flex-shrink: 0; }
+      @media (prefers-color-scheme: dark) { .brand-mark { border: 1px solid rgba(244, 241, 234, 0.16); } }
+      nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.92rem; }
+      nav a { color: var(--ink-2); text-decoration: none; }
+      nav a:hover, nav a:focus-visible { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+      main { padding-block: 28px 48px; }
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--hairline);
+        border-radius: 20px;
+        padding: clamp(22px, 4vw, 40px);
+      }
+      h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.25rem); line-height: 1.2; letter-spacing: -0.025em; }
+      .note { padding: 14px 16px; background: var(--surface-muted); border-radius: 12px; color: var(--ink); margin: 16px 0 22px; font-size: 0.94rem; }
+      h2 { margin: 26px 0 10px; font-size: 1.15rem; color: var(--ink); }
+      p, li { color: var(--ink-2); }
+      ul { padding-left: 20px; }
+      li { margin-block: 6px; }
+      code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+      a { color: var(--pine); text-underline-offset: 3px; }
+      footer { padding-block: 20px 36px; border-top: 1px solid var(--hairline); font-size: 0.85rem; color: var(--ink-3); }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./index.html">
+        <picture>
+          <source srcset="./assets/mark-dark.svg" media="(prefers-color-scheme: dark)" />
+          <img class="brand-mark" src="./assets/mark-light.svg" alt="" width="28" height="28" />
+        </picture>
+        <span>TapBest</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a href="./support.html" aria-current="page">Support</a>
+      </nav>
+    </header>
+    <main>
+      <article class="panel">
+        <h1>TapBest Support</h1>
+        <p>Need help with TapBest on iPhone or Chrome? Review the common questions below or email support at <a href="mailto:haorand16&#64;gmail&#46;com">haorand16&#64;gmail&#46;com</a> with the version string from <strong>Settings → About &amp; Legal → Copy app version</strong>.</p>
+        <div class="note"><strong>Privacy reminder:</strong> When reporting a bug, share only the app version and steps to reproduce. Never send real credit card numbers, bank statements, or personal account screenshots.</div>
+
+        <h2>Common questions</h2>
+        <ul>
+          <li><strong>How do I move my wallet between Chrome and iPhone without an account?</strong> Use <em>Export JSON</em> in Settings (iOS) or My Cards (Chrome) to save a <code>cardwise.sync</code> v2 file, then choose <em>Import JSON</em> on the other device.</li>
+          <li><strong>Why does Costco show different card rules in-store vs online?</strong> US Costco warehouses accept Visa credit cards only, while Costco.com accepts Visa and Mastercard online (excluding American Express and Discover). Wholesale clubs are also excluded from most Supermarket/Grocery bonuses.</li>
+          <li><strong>Why are rotating 5% bonus categories marked unactivated?</strong> Issuers require quarterly activation and can update category lists. TapBest keeps newly added quarterly bonuses unactivated until you confirm activation.</li>
+          <li><strong>How do I cancel TapBest Pro?</strong> Open iPhone <em>Settings → Apple Account → Subscriptions → TapBest Pro</em>, or tap <em>Manage Subscription</em> inside the TapBest Pro sheet.</li>
+          <li><strong>How do I delete my cloud account?</strong> Open <em>Settings → Account &amp; Sync → Delete account &amp; cloud data</em>. Deleting your account removes your cloud snapshot and revokes your session without wiping your local iPhone wallet unless you choose to clear local data.</li>
+        </ul>
+
+        <h2>Contact</h2>
+        <p>Email support: <a href="mailto:haorand16&#64;gmail&#46;com">haorand16&#64;gmail&#46;com</a></p>
+        <p>Published help &amp; legal pages: <a href="https://haorandai.github.io/tapbest/">https://haorandai.github.io/tapbest/</a> · <a href="https://haorandai.github.io/tapbest/privacy.html">Privacy Policy</a> · <a href="https://haorandai.github.io/tapbest/terms.html">Terms of Use</a></p>
+      </article>
+    </main>
+    <footer>
+      <p>TapBest · <a href="./index.html">Overview</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms</a> · <a href="mailto:haorand16&#64;gmail&#46;com">haorand16&#64;gmail&#46;com</a></p>
+    </footer>
+  </body>
+</html>

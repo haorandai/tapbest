@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Terms of Use — TapBest</title>
+    <meta name="description" content="TapBest terms of use, estimate disclaimers, and optional subscription terms." />
+    <link rel="icon" type="image/svg+xml" href="./assets/mark-dark.svg" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --canvas: #f5f4f0;
+        --surface: #ffffff;
+        --surface-muted: #efebe8;
+        --ink: #181715;
+        --ink-2: #464341;
+        --ink-3: #524e4b;
+        --hairline: rgba(24, 23, 21, 0.10);
+        --pine: #365e47;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --canvas: #151413;
+          --surface: #1f1e1c;
+          --surface-muted: #262422;
+          --ink: #f4f3ef;
+          --ink-2: #bcb8b4;
+          --ink-3: #aba7a3;
+          --hairline: rgba(244, 243, 239, 0.12);
+          --pine: #8bb99e;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+        background: var(--canvas);
+        color: var(--ink);
+        line-height: 1.65;
+      }
+      header, main, footer { max-width: 760px; margin: 0 auto; padding-inline: 20px; }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-block: 24px 16px;
+        border-bottom: 1px solid var(--hairline);
+      }
+      .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); }
+      .brand-mark { display: block; width: 28px; height: 28px; border-radius: 7px; flex-shrink: 0; }
+      @media (prefers-color-scheme: dark) { .brand-mark { border: 1px solid rgba(244, 241, 234, 0.16); } }
+      nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.92rem; }
+      nav a { color: var(--ink-2); text-decoration: none; }
+      nav a:hover, nav a:focus-visible { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+      main { padding-block: 28px 48px; }
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--hairline);
+        border-radius: 20px;
+        padding: clamp(22px, 4vw, 40px);
+      }
+      h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.25rem); line-height: 1.2; letter-spacing: -0.025em; }
+      .meta { font-size: 0.86rem; color: var(--ink-3); margin-bottom: 18px; }
+      h2 { margin: 28px 0 10px; font-size: 1.15rem; color: var(--ink); }
+      p, li { color: var(--ink-2); }
+      ul { padding-left: 20px; }
+      li { margin-block: 6px; }
+      a { color: var(--pine); text-underline-offset: 3px; }
+      footer { padding-block: 20px 36px; border-top: 1px solid var(--hairline); font-size: 0.85rem; color: var(--ink-3); }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./index.html">
+        <picture>
+          <source srcset="./assets/mark-dark.svg" media="(prefers-color-scheme: dark)" />
+          <img class="brand-mark" src="./assets/mark-light.svg" alt="" width="28" height="28" />
+        </picture>
+        <span>TapBest</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html" aria-current="page">Terms of Use</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+    <main>
+      <article class="panel">
+        <h1>Terms of Use</h1>
+        <p class="meta">Effective date: December 22, 2026</p>
+
+        <h2>1. Apple Standard EULA</h2>
+        <p>For the TapBest iOS application distributed via the Apple App Store, your use is also governed by Apple&rsquo;s Standard Licensed Application End User License Agreement (EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>.</p>
+
+        <h2>2. Informational estimates only</h2>
+        <p>TapBest provides informational credit card reward estimates based on rates, rotating calendars, offers, and point valuations that you review and maintain. TapBest is not financial, tax, or legal advice, and is not affiliated with or endorsed by any card issuer or merchant.</p>
+        <ul>
+          <li>Final merchant category coding (MCC), bonus caps, offer eligibility, and reward payout are decided solely by your card issuer.</li>
+          <li>Starter card templates and merchant caveats are editable baselines; verify current terms directly with your card issuer before purchasing.</li>
+        </ul>
+
+        <h2>3. Optional TapBest Pro auto-renewing subscriptions (iOS)</h2>
+        <p>Core on-device card picking, savings tracking, Live Activities, store arrival alerts, and manual JSON export/import remain free without an account. In builds that offer TapBest Pro for optional cross-device cloud sync:</p>
+        <ul>
+          <li>Payment is charged to your Apple ID account at confirmation of purchase.</li>
+          <li>Subscriptions automatically renew at the selected interval (monthly or annual) unless canceled at least 24 hours before the end of the current period.</li>
+          <li>You can manage or cancel your subscription anytime in Apple Account Settings (<code>Settings → Apple Account → Subscriptions</code>).</li>
+          <li>Deleting a TapBest cloud sync account removes cloud data and ends your session, but does not cancel an active Apple subscription.</li>
+        </ul>
+
+        <h2>4. Local storage &amp; user responsibility</h2>
+        <p>Local browser storage and device storage are not encrypted financial vaults. Never enter card numbers, CVVs, bank passwords, or other sensitive credentials into TapBest.</p>
+
+        <h2>5. Disclaimer of warranties</h2>
+        <p>TapBest is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo; without warranties of any kind to the fullest extent permitted by applicable law.</p>
+
+        <h2>6. Contact</h2>
+        <p>Questions about these terms? Email <a href="mailto:haorand16&#64;gmail&#46;com">haorand16&#64;gmail&#46;com</a> or visit <a href="./support.html">TapBest Support</a>.</p>
+      </article>
+    </main>
+    <footer>
+      <p>TapBest · <a href="./index.html">Overview</a> · <a href="./privacy.html">Privacy</a> · <a href="./support.html">Support</a> · <a href="mailto:haorand16&#64;gmail&#46;com">haorand16&#64;gmail&#46;com</a></p>
+    </footer>
+  </body>
+</html>

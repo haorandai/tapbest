@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — TapBest</title>
+    <meta name="description" content="TapBest privacy policy for iOS and Chrome, covering offline standalone mode and optional cloud sync." />
+    <link rel="icon" type="image/svg+xml" href="./assets/mark-dark.svg" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --canvas: #f5f4f0;
+        --surface: #ffffff;
+        --surface-muted: #efebe8;
+        --ink: #181715;
+        --ink-2: #464341;
+        --ink-3: #524e4b;
+        --hairline: rgba(24, 23, 21, 0.10);
+        --pine: #365e47;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --canvas: #151413;
+          --surface: #1f1e1c;
+          --surface-muted: #262422;
+          --ink: #f4f3ef;
+          --ink-2: #bcb8b4;
+          --ink-3: #aba7a3;
+          --hairline: rgba(244, 243, 239, 0.12);
+          --pine: #8bb99e;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+        background: var(--canvas);
+        color: var(--ink);
+        line-height: 1.65;
+      }
+      header, main, footer { max-width: 760px; margin: 0 auto; padding-inline: 20px; }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-block: 24px 16px;
+        border-bottom: 1px solid var(--hairline);
+      }
+      .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); }
+      .brand-mark { display: block; width: 28px; height: 28px; border-radius: 7px; flex-shrink: 0; }
+      @media (prefers-color-scheme: dark) { .brand-mark { border: 1px solid rgba(244, 241, 234, 0.16); } }
+      nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.92rem; }
+      nav a { color: var(--ink-2); text-decoration: none; }
+      nav a:hover, nav a:focus-visible { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+      main { padding-block: 28px 48px; }
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--hairline);
+        border-radius: 20px;
+        padding: clamp(22px, 4vw, 40px);
+      }
+      h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.25rem); line-height: 1.2; letter-spacing: -0.025em; }
+      .meta { font-size: 0.86rem; color: var(--ink-3); margin-bottom: 18px; }
+      .summary { padding: 16px; background: var(--surface-muted); border-radius: 12px; font-weight: 600; color: var(--ink); margin-bottom: 20px; }
+      h2 { margin: 28px 0 10px; font-size: 1.15rem; color: var(--ink); }
+      p, li { color: var(--ink-2); }
+      ul { padding-left: 20px; }
+      li { margin-block: 6px; }
+      table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 0.92rem; }
+      th, td { padding: 10px 8px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--hairline); }
+      th { color: var(--ink); font-weight: 600; }
+      td { color: var(--ink-2); }
+      code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+      a { color: var(--pine); text-underline-offset: 3px; }
+      footer { padding-block: 20px 36px; border-top: 1px solid var(--hairline); font-size: 0.85rem; color: var(--ink-3); }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./index.html">
+        <picture>
+          <source srcset="./assets/mark-dark.svg" media="(prefers-color-scheme: dark)" />
+          <img class="brand-mark" src="./assets/mark-light.svg" alt="" width="28" height="28" />
+        </picture>
+        <span>TapBest</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+    <main>
+      <article class="panel">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective date: December 22, 2026 · Applies to TapBest for iOS and TapBest Chrome Extension</p>
+        <p class="summary">TapBest works completely offline and signed out by default. No analytics, advertising SDKs, or bank-linking credentials are included in any build.</p>
+
+        <h2>Summary by build mode</h2>
+        <table>
+          <thead>
+            <tr><th>Mode</th><th>Data leaving your device</th><th>Account required?</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Offline Standalone</strong><br />(Chrome standalone build &amp; local-only iOS builds)</td>
+              <td><strong>None.</strong> Chrome standalone enforces <code>connect-src 'none'</code>. All wallet cards, offers, saved stores, and recorded purchases stay strictly on your device.</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Optional Cloud Sync</strong><br />(Opt-in builds when you explicitly sign in with Apple or Google)</td>
+              <td>Only when you sign in and sync: user ID, authentication provider/email, and scrubbed <code>cardwise.sync</code> v2 wallet records (cards, reward rates, point valuations, offers, and recorded purchase summaries).</td>
+              <td>Optional (you may always use guest mode and manual JSON export)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>1. Information we never collect</h2>
+        <ul>
+          <li>Card numbers, expiration dates, CVVs, or bank/issuer login credentials.</li>
+          <li>Raw captured bank offer terms or local offer review evidence.</li>
+          <li>Imported bank statements (CSV, OFX, QFX) or PayPal activity files (parsed strictly on-device).</li>
+          <li>Saved store coordinates, geofence events, or GPS location history (iOS store arrival alerts run strictly on-device via CoreLocation region monitoring).</li>
+          <li>Third-party analytics, crash-tracking beacons, or cross-app advertising identifiers.</li>
+        </ul>
+
+        <h2>2. Offline standalone operation (default)</h2>
+        <p>When you use TapBest without signing in—or in the Chrome standalone build—your wallet, offers, point valuations, saved stores, and recorded purchases are stored locally on your device (App Group / local storage on iOS, or Chrome local extension storage). You can export a canonical <code>cardwise.sync</code> v2 JSON file or delete all local data at any time inside Settings.</p>
+
+        <h2>3. Optional cloud sync &amp; account deletion</h2>
+        <p>In cloud-sync-enabled builds, signing in with Apple or Google is completely optional. Before any sync upload, TapBest projects your wallet onto a strict whitelist (<code>cardwise.sync</code> v2) that strips structured identifiers, raw offer text, saved stores, and extra fields.</p>
+        <ul>
+          <li><strong>Authentication tokens:</strong> Stored in the iOS Keychain (<code>ThisDeviceOnly</code>) on iPhone, or Chrome extension storage in cloud-sync Chrome builds.</li>
+          <li><strong>Permanent deletion (Apple Guideline 5.1.1(v)):</strong> Signed-in users can permanently delete their cloud wallet snapshot and authentication account directly inside the app (Settings → Account &amp; Sync → Delete account &amp; cloud data). For Sign in with Apple accounts, the server revokes the Apple refresh token before completing deletion and fails closed if re-authentication is needed.</li>
+          <li><strong>Subscriptions:</strong> In-app subscriptions are processed exclusively by Apple through StoreKit 2. TapBest does not receive your payment card details. Deleting your cloud account does not automatically cancel an active Apple subscription—cancel anytime in Apple Account Settings.</li>
+        </ul>
+
+        <h2>4. iOS Location &amp; Live Activities</h2>
+        <p>Optional store arrival alerts use on-device region monitoring for up to 20 stores you save yourself. Coordinates and arrival triggers remain on your iPhone and are never uploaded. Lock-screen card details stay hidden unless you explicitly enable <em>Lock-screen details</em> in Settings.</p>
+
+        <h2>5. Contact &amp; updates</h2>
+        <p>For privacy questions or data inquiries, email <a href="mailto:haorand16&#64;gmail&#46;com">haorand16&#64;gmail&#46;com</a> or visit <a href="./support.html">TapBest Support</a> (<code>https://haorandai.github.io/tapbest/support.html</code>). Material changes to this policy will update the effective date at the top of this page.</p>
+      </article>
+    </main>
+    <footer>
+      <p>TapBest · <a href="./index.html">Overview</a> · <a href="./terms.html">Terms</a> · <a href="./support.html">Support</a> · <a href="mailto:haorand16&#64;gmail&#46;com">haorand16&#64;gmail&#46;com</a></p>
+    </footer>
+  </body>
+</html>

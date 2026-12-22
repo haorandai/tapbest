@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1000 1000">
+  <!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <style>
+    #alabaster-front-card {
+      animation: card-float 2.4s ease-in-out infinite;
+    }
+    @keyframes card-float {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(14px, -14px); }
+    }
+  </style>
+  <rect id="graphite-background" width="1000" height="1000" fill="#17181B"/>
+  <g id="slate-back-card">
+    <path id="back-card-face" d="M169 365H684.5C712.8 365 735.7 386.6 735.7 413.4V673C735.7 699.8 712.8 721.4 684.5 721.4H169C140.5 721.4 117.4 699.8 117.4 673V413.4C117.4 386.6 140.5 365 169 365Z" fill="#3A3D45"/>
+    <path id="back-card-rim" d="M169 365.6H684.5C712.5 365.6 735.1 386.9 735.1 413.4V673C735.1 699.5 712.5 720.8 684.5 720.8H169C140.8 720.8 118 699.5 118 673V413.4C118 386.9 140.8 365.6 169 365.6Z" fill="none" stroke="#F4F1EA" stroke-opacity=".055" stroke-width="1"/>
+  </g>
+  <g id="alabaster-front-card">
+    <path id="front-card-face" d="M313.8 279.35H834.7C861.4 279.35 883 300.85 883 327.4V589.4C883 616.5 860.6 638.45 833 638.45H313.9C284.8 638.45 261.25 616.5 261.25 589.4V328.8C261.25 301.5 284.8 279.35 313.8 279.35Z" fill="#F4F1EA"/>
+    <path id="gold-corner" d="M736.3 279.35H834.7C861.4 279.35 883 300.85 883 327.4V419.45Z" fill="#C8A86B"/>
+    <path id="gold-corner-rim" d="M737.9 280.06H834.7C861 280.06 882.29 301.2 882.29 327.4V417.8" fill="none" stroke="#F4F1EA" stroke-opacity=".24" stroke-width=".8"/>
+  </g>
+</svg>

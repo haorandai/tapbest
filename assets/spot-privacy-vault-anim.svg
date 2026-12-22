@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <style>
+    #lock-shackle {
+      animation: shackle-click 2.8s ease-in-out infinite;
+    }
+    #gold-key-slot {
+      animation: keyhole-pulse 2.8s ease-in-out infinite;
+    }
+    @keyframes shackle-click {
+      0%, 14%, 55%, 100% { transform: translateY(0); }
+      37%, 45% { transform: translateY(-6px); }
+      45% { animation-timing-function: cubic-bezier(.4, 0, .2, 1); }
+    }
+    @keyframes keyhole-pulse {
+      0%, 54%, 84%, 100% { opacity: .86; }
+      63% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #lock-shackle, #gold-key-slot { animation: none; }
+    }
+  </style>
+  <!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <rect id="graphite-background" width="512" height="512" fill="#17181B"/>
+  <path id="titanium-shield" fill="#3A3D45" d="M256 61.2C209.1 91.9 155.1 108.3 88 116.7V177.5C88 309.6 127.3 369.9 256 443.2C384.7 369.9 424 309.6 424 177.5V116.7C356.9 108.3 302.9 91.9 256 61.2Z"/>
+  <g id="padlock">
+    <path id="lock-shackle" fill="#F4F1EA" d="M185.25 223V187.6C185.25 151 216.9 121.35 256 121.35C295.1 121.35 326.75 151 326.75 187.6V223H302.8V187.6C302.8 164 281.85 145 256 145C230.15 145 209.2 164 209.2 187.6V223Z"/>
+    <path id="alabaster-lock" fill="#F4F1EA" d="M177.4 215.9H334.6C343.1 215.9 350 222.8 350 231.3V318.2C350 330.35 340.15 340.2 328 340.2H184C171.85 340.2 162 330.35 162 318.2V231.3C162 222.8 168.9 215.9 177.4 215.9Z"/>
+    <rect id="gold-key-slot" x="243.75" y="244.5" width="24.5" height="67.5" rx="12.25" fill="#C8A86B"/>
+  </g>
+</svg>
